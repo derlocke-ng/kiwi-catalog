@@ -24,6 +24,8 @@ https://github.com/derlocke-ng/kiwi-cli-tools-desktop.git
 https://github.com/derlocke-ng/kiwi-proxy.git
 https://github.com/derlocke-ng/kiwi-fox.git
 https://github.com/derlocke-ng/kiwi-custodia.git
+# Kiwi Hotspot: a Wi-Fi hotspot whose devices go through one kiwi-proxy exit
+https://github.com/derlocke-ng/kiwi-hotspot.git
 https://github.com/derlocke-ng/kiwi-server.git
 # Kiwi Agent: a person's computer in a network kiwi-server runs
 https://github.com/derlocke-ng/kiwi-agent.git
